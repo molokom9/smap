@@ -1,24 +1,37 @@
-# smap — разведка и аудит своих сайтов
+smap
 
-Консольная утилита для пассивного анализа веб-ресурсов: открытые порты, поддомены, DNS (SPF/DMARC/DKIM), HTTP-заголовки, TLS, cookies, CORS, «забытые» файлы. Выдаёт риск-скор 0–100 и подсказки по исправлению.
+Консольная утилита для пассивной разведки и аудита собственных веб-ресурсов на Python
+О проекте
 
-⚠️ Только для своих ресурсов / bug bounty scope. Ничего не эксплуатирует.
-Установка (Linux)
-bash
+smap — терминальный инструмент для анализа сайтов и серверов: показывает, что видно снаружи — открытые порты, поддомены, DNS-записи, HTTP-заголовки, TLS, cookies, CORS и «забытые» файлы. Ничего не эксплуатирует — только диагностирует и выдаёт риск-скор с подсказками по исправлению. Только для своих ресурсов / bug bounty scope.
+Возможности
+
+    Единый скан — поддомены, IP, DNS, HTTP, TLS, порты, favicon, файлы и риск-скор за один запуск
+
+    Поддомены из 6 источников — crt.sh, AlienVault, Anubis, RapidDNS, HackerTarget, urlscan.io
+
+    DNS-аудит — MX, NS, TXT, SPF, DMARC, DKIM, CAA, DNSSEC с разбором ошибок
+
+    Веб-анализ — заголовки безопасности, фреймворки, cookies, CORS, HTTP-методы, админ-панели
+
+    Скан портов — 50+ типовых портов с баннерами и пометкой опасных сервисов
+
+    Отчёты и diff — Markdown-отчёт, JSON-вывод, сравнение двух сканов, история
+
+Быстрый старт
 
 sudo apt install -y python3 python3-venv python3-pip whois
 chmod +x smap.py
-./smap.py help          # первый запуск сам создаст .venv и поставит зависимости
+./smap.py help
 
-Запуск
+Первый запуск сам создаст .venv и поставит зависимости.
 bash
 
 ./smap.py scan example.com       # полный скан
 ./smap.py critical example.com   # только критичное
-./smap.py quick example.com      # быстро
-./smap.py ports example.com      # порты
 ./smap.py report example.com     # Markdown-отчёт
-./smap.py scan example.com -o s.json   # сохранить JSON
-./smap.py diff s1.json s2.json         # сравнить
 
-smap v1.2.5 · Qwile Software © 2026
+Скриншот
+<p align="center"> <img width="800" alt="smap CLI" src="https://github.com/user-attachments/assets/PLACEHOLDER" /> </p>
+
+Qwile Software © 2026 · Только для своих целей
