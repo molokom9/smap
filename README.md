@@ -1,3 +1,6 @@
+<img width="2050" height="1166" alt="image" src="https://github.com/user-attachments/assets/8580e510-29a8-4ffc-a5ad-aaae4620b480" />
+
+
 # smap
 
 Консольная утилита для пассивной разведки и аудита собственных веб-ресурсов на Python
