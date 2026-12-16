@@ -1,6 +1,3 @@
-<img width="2050" height="1166" alt="image" src="https://github.com/user-attachments/assets/8580e510-29a8-4ffc-a5ad-aaae4620b480" />
-
-
 # smap
 
 Консольная утилита для пассивной разведки и аудита собственных веб-ресурсов на Python
@@ -35,6 +32,6 @@ bash
 ./smap.py report example.com     # Markdown-отчёт
 
 Скриншот
-<p align="center"> <img width="800" alt="smap CLI" src="https://github.com/user-attachments/assets/PLACEHOLDER" /> </p>
+<img width="2050" height="1166" alt="image" src="https://github.com/user-attachments/assets/8580e510-29a8-4ffc-a5ad-aaae4620b480" />
 
 Qwile Software © 2026 · Только для своих целей
